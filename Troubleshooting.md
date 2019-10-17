@@ -1,6 +1,8 @@
 <!-- markdownlint-disable MD002 -->
 <!-- markdownlint-disable MD041 -->
 
+Updated: 2019-09-28
+
 #### Table of content
 
 - [VNC Viewer connection problem "Too many security failures"](#vnc-viewer-connection-problem-%22too-many-security-failures%22)
